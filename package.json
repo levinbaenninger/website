@@ -16,7 +16,7 @@
     "@shikijs/themes": "4.8.2",
     "@shikijs/transformers": "4.8.2",
     "@shikijs/twoslash": "4.8.2",
-    "@tanstack/react-hotkeys": "0.22.3",
+    "@tanstack/react-hotkeys": "1.1.0",
     "@typescript/vfs": "1.6.6",
     "@vercel/analytics": "2.0.1",
     "@vercel/speed-insights": "2.1.1",
