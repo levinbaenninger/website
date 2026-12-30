@@ -121,7 +121,11 @@ export default defineConfig({
   },
   lint: {
     extends: [core, next, react, vitestTestsOnly, antiSlop],
-    ignorePatterns: core.ignorePatterns,
+    ignorePatterns: [
+      ...(core.ignorePatterns ?? []),
+      // Their types come from `@tanstack-source/ci`, which is not on npm.
+      ".source/**",
+    ],
     jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
     overrides: [
       {
