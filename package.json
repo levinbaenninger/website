@@ -63,7 +63,7 @@
     "@types/react-dom": "19.3.0",
     "@vitest/coverage-v8": "5.1.2",
     "babel-plugin-react-compiler": "1.0.0",
-    "fallow": "3.59.1",
+    "fallow": "4.1.0",
     "happy-dom": "21.0.4",
     "mprocs": "0.9.6",
     "shadcn": "4.24.1",
