@@ -1138,7 +1138,7 @@ const validateBareBooleanAttribute = (
 ): void => {
   const attribute = attributes.get(name);
   if (attribute === undefined) {
-    return undefined;
+    return;
   }
   diagnostics.capture(attribute, () => {
     if (attribute.type !== "mdxJsxAttribute" || attribute.value !== null) {

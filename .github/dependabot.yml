@@ -3,6 +3,8 @@ version: 2
 updates:
   - package-ecosystem: npm
     directory: /
+    assignees:
+      - levinbaenninger
     schedule:
       interval: weekly
       day: monday
@@ -25,6 +27,8 @@ updates:
 
   - package-ecosystem: github-actions
     directory: /
+    assignees:
+      - levinbaenninger
     schedule:
       interval: weekly
       day: monday
