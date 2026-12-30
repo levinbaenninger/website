@@ -71,7 +71,7 @@
     "tailwindcss": "4.3.5",
     "tw-animate-css": "1.5.0",
     "typescript": "6.0.3",
-    "ultracite": "7.12.4",
+    "ultracite": "8.4.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },
