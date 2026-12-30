@@ -51,7 +51,7 @@ jobs:
       - name: Enforce architecture boundaries
         run: vp run architecture
       - name: Enforce zero dead code
-        uses: fallow-rs/fallow@24e8f4ba29795d510fa75364f3ed530817eb8e83 # v3.59.1
+        uses: fallow-rs/fallow@79cb25b6b597cb95599d61d7afc10c332c29ffbb # v4.1.0
         with:
           command: dead-code
           format: compact
@@ -61,7 +61,7 @@ jobs:
           comment: false
       - name: Audit changed code with fallow
         if: ${{ github.event_name == 'pull_request' }}
-        uses: fallow-rs/fallow@24e8f4ba29795d510fa75364f3ed530817eb8e83 # v3.59.1
+        uses: fallow-rs/fallow@79cb25b6b597cb95599d61d7afc10c332c29ffbb # v4.1.0
         with:
           command: audit
           gate: new-only
@@ -84,7 +84,7 @@ jobs:
         with:
           fetch-depth: 0
       - name: Comment changed-code audit
-        uses: fallow-rs/fallow@24e8f4ba29795d510fa75364f3ed530817eb8e83 # v3.59.1
+        uses: fallow-rs/fallow@79cb25b6b597cb95599d61d7afc10c332c29ffbb # v4.1.0
         with:
           command: audit
           gate: new-only
